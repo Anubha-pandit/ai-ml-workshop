@@ -28,6 +28,14 @@ Data manipulation and exploration of the HR employee attrition dataset in `data/
 - Min-Max normalization and standardization, one-hot and label encoding
 - Visualisation and correlation heatmap
 
+### Data visualisation — `data-visualisation.ipynb`
+Day 3 of the workshop, visualising the car price dataset with Matplotlib and Seaborn:
+
+- Histograms with KDE for every numerical variable, with skewness and kurtosis
+- Box plots, count plots with labels, pie charts and scatter plots (car length vs price)
+- Comparing price by fuel type with hue
+- Correlation matrix and annotated heatmaps; finding highly correlated features (> 0.85)
+
 ### Datasets — `data/`
 - `car_price.csv` — car specifications and price, used in the car price notebook
 - `hr-employee-attrition.csv` — HR employee attrition dataset, used in the attrition notebook
